@@ -14,7 +14,7 @@
 Control your mouse with your controller! MotionCurosr reads your controller's gyro data to offset your cursors position and simulate left clicks. No longer are you chained to a mouse and keyboard, when you just want to sit back and relax playing games with your controller. This program fills a hole in Wii U emulation, enabling you to fully enjoy the benefits of the touchscreen without having to reach for your mouse. But not just in Wii U emulation, 3Ds, Bluestacks or just plain when you have your laptop plugged into a TV the chains are off. Control Windows now with your controller on your couch, with your chair leened back. Break the input triangle into a focused dot.
 
 # Compatibility
-If your controller ist not supported, it likely has something to do with SDL not supporting it. In that case you can try updating it. Go to SDL3s Github and download the Latest version for x64 (not x86) and replace the SDL3.dll that is inside the MotionCurosor release package.
+If your controller ist not supported (will have [gyro not working] or something like that as a tag), it likely has something to do with SDL not supporting it. In that case you can try updating it. Go to SDL3s Github and download the Latest version for x64 (not x86) and replace the SDL3.dll that is inside the MotionCurosor release package.
 Btw. 8bitdos ultimate something something only works in Bluetooth mode. I think that has something to with a usb controller being XInput and that is not build for gyro motion shit idk 
 
 # How To
